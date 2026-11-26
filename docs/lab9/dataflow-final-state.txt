@@ -1,0 +1,214 @@
+Observed in Google Cloud Console on 26 November 2026.
+
+peach-lab9-text-to-bigquery
+ Clone
+ Stop
+ Archive
+ Import as pipeline
+ Share
+Trigger
+Send feedback
+Job Graph
+Execution Details
+Job Metrics
+Cost
+Recommendations
+Job steps view
+Graph view
+Clear selection
+Read from source
+Succeeded
+4 sec
+2 of 2 stages succeeded
+Javascrip…avascript
+Succeeded
+1 sec
+1 of 1 stage succeeded
+BigQueryC…oTableRow
+Succeeded
+0 sec
+1 of 1 stage succeeded
+Insert in… Bigquery
+Succeeded
+6 sec
+20 of 20 stages succeeded
+Logs
+Show
+Job info
+Job name	
+peach-lab9-text-to-bigquery
+
+Job ID	
+2026-11-14_00_59_20-12402092966059281909
+
+Job type	
+Batch
+
+Job status	
+ Succeeded
+
+SDK version	
+Apache Beam SDK for Java 2.77.0
+
+Job region
+	
+us-central1
+
+Current workers 
+	
+0
+
+Latest worker status	
+Worker pool stopped.
+
+Start time	
+November 14, 2026, 10:59:22 AM GMT+2
+
+Elapsed time	
+3 min 54 sec
+
+Encryption type	
+Google-managed
+
+Dataflow Prime 
+	
+Disabled
+
+Knowledge Catalog Lineage 
+	
+Disabled
+
+Portable Runner 
+	
+Enabled
+
+Dataflow Shuffle 
+	
+Enabled
+Resource metrics
+Current vCPUs 
+	
+2
+
+Total vCPU time 
+	
+0.074 vCPU hr
+
+Current memory 
+	
+8 GB
+
+Total memory time 
+	
+0.297 GB hr
+
+Current HDD PD 
+	
+25 GB
+
+Total HDD PD time 
+	
+0.927 GB hr
+
+Total Shuffle data processed 
+	
+1.96 KB
+
+Billable Shuffle data processed 
+	
+503 B
+Labels
+goog-dataflow-provided-template-name	
+gcs_text_to_bigquery
+
+goog-dataflow-provided-template-type	
+legacy
+
+goog-dataflow-provided-template-version	
+2026-11-03-00_rc00
+Tags
+—
+Manage tags
+Pipeline options
+appName	
+TextIOToBigQuery
+
+bigQueryLoadingTemporaryDirectory	
+gs://probable-maker-514708-r1-lab9-dataflow/temp
+
+dataflowServiceOptions	
+[]
+
+filesToStage	
+[/b/f/w/src/git/templates/v1/target/classes, /b/f/w/src/git/templates/metadata/target/metadata-1.0-SNAPSHOT.jar, /root/.m2/repository/com/google/guava/guava/33.1.0-jre/guava-33.1.0-jre.jar, /root/.m2/repository/org/apache/beam/beam-sdks-java-core/2.77.0/beam-sdks-java-core-2.77.0.jar, /root/.m2/repo
+…
+See all
+
+gcpTempLocation	
+gs://probable-maker-514708-r1-lab9-dataflow/staging
+
+inputFilePattern	
+gs://probable-maker-514708-r1-lab9-dataflow/names.txt
+
+javascriptTextTransformFunctionName	
+process
+
+javascriptTextTransformGcsPath	
+gs://probable-maker-514708-r1-lab9-dataflow/transform.js
+
+jobName	
+peach-lab9-text-to-bigquery
+
+JSONPath	
+gs://probable-maker-514708-r1-lab9-dataflow/schema.json
+
+labels	
+{goog-dataflow-provided-template-name=gcs_text_to_bigquery, goog-dataflow-provided-template-version=2026-11-03-00_rc00, goog-dataflow-provided-template-type=legacy}
+
+machineType	
+e2-standard-2
+
+maxNumWorkers	
+1
+
+numWorkers	
+1
+
+outputTable	
+probable-maker-514708-r1:peach_lab9.usa_names
+
+pipelineProtoHash	
+caf0ccbc16d85ee40f2706f0b7aa26c1608214a0d12c0deddc76d4d107a9d536
+
+pipelineUrl	
+gs://dataflow-templates-libraries/2026-11-03-00_RC00/staging/pipeline-yvDMvBbYXuQPJwbwt6omwWCCFKDRLA3t3HbU0Qep1TY.pb
+
+project	
+probable-maker-514708-r1
+
+region	
+us-central1
+
+runner	
+org.apache.beam.runners.dataflow.DataflowRunner
+
+sdkContainerImage	
+–
+
+serviceAccountEmail	
+peach-dataflow@probable-maker-514708-r1.iam.gserviceaccount.com
+
+stagingLocation	
+gs://dataflow-templates-libraries/2026-11-03-00_RC00/staging/
+
+templateLocation	
+gs://dataflow-templates-us-central1/latest/GCS_Text_to_BigQuery
+
+tempLocation	
+gs://probable-maker-514708-r1-lab9-dataflow/staging
+
+userAgent	
+Apache_Beam_SDK_for_Java/2.77.0(JRE_17_environment)
+
+Equivalent 
+REST

@@ -19,6 +19,19 @@ sign-in, the Home dashboard displayed the workspace's empty task list rather
 than a loading state. Cloud Run logged HTTP 200 for the authenticated
 `GET /api/v1/items` requests made during the check.
 
+Rechecked on **26 November 2026** after Cognito Google sign-in. The Home
+dashboard and Board loaded successfully. The authenticated browser request
+`GET /api/v1/items?limit=100` returned **HTTP 200** with
+`{"items":[],"total":0}`. This endpoint queries PostgreSQL; the empty result
+is the signed-in user's empty workspace, not a loading or error state.
+The [saved request summary and response](peach-db-check.json) exclude tokens
+and request headers. This is a new verification, separate from the check on
+14 November.
+
+![Authenticated Peach dashboard](peach-db-dashboard.jpg)
+
+![Peach Board after a successful database read](peach-db-board.jpg)
+
 The project has a $5 budget with alerts at 50%, 90%, and 100%. The budget does
 not cap spending. Keep Cloud SQL running while the live URL is needed for
 grading, then follow the [cleanup instructions](../../gcp/README.md#stop-or-clean-up).
@@ -62,6 +75,12 @@ removed. A JavaScript function converted each line to a JSON object with
 integer `year` and `registered_births` fields. The job succeeded, and a
 BigQuery query verified that all 20 output rows matched the original CSV
 exactly, covering 2000–2019 and totaling 395,535 registered births.
+
+On **26 November 2026**, reopened the original **14 November** job
+`2026-11-14_00_59_20-12402092966059281909` in Google Cloud Console.
+Its final status is **Succeeded**, current workers **0**, and latest worker
+status **Worker pool stopped**. The refreshed screenshot below shows that
+historical job's completed state; no new Dataflow job was launched.
 
 ![Successful Cloud Storage Text to BigQuery job](dataflow.jpg)
 

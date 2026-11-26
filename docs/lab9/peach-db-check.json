@@ -1,0 +1,14 @@
+{
+  "verified_on": "2026-11-26",
+  "frontend": "https://probable-maker-514708-r1.web.app/items",
+  "authenticated": true,
+  "request": {
+    "method": "GET",
+    "url": "https://probable-maker-514708-r1.web.app/api/v1/items?limit=100",
+    "status": 200
+  },
+  "response": {
+    "items": [],
+    "total": 0
+  }
+}
