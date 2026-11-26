@@ -1,0 +1,30 @@
+Verified on 26 November 2026 in Google Cloud Console.
+Processor: peach-lab9-ocr (Document OCR)
+Processor ID: f8f9bf81efe0c8c3
+Project: probable-maker-514708-r1
+Region: us
+Input: ocr-demo-receipt.pdf, one page containing a synthetic receipt image.
+
+Document OCR analysis
+New document
+Export JSON
+Edit OCR Settings
+PEACH CAFE
+
+DEMO RECEIPT
+
+1 x Coffee
+
+$3.00
+
+$6.00
+
+2 x Bagel
+
+TOTAL
+
+$9.00
+
+Thank you!
+
+1

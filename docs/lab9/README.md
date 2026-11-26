@@ -86,12 +86,22 @@ historical job's completed state; no new Dataflow job was launched.
 
 ## Document AI OCR
 
-Processed Google's **Expense** sample in the [public Document AI demo](https://docs.cloud.google.com/document-ai/docs/try-docai).
-The OCR tab showed detected text such as `STOP&SHOP` alongside the bounding
-boxes on the receipt. The Fields tab extracted line items and amounts,
-including `JSPH ORG HUMMUS` at `5.99`.
+On **26 November 2026**, processed a [one-page PDF](ocr-demo-receipt.pdf)
+in **Google Cloud Console**, using the project's own **Document OCR**
+processor `peach-lab9-ocr` (`f8f9bf81efe0c8c3`, location `us`, project
+`probable-maker-514708-r1`). The PDF embeds the synthetic Peach Cafe receipt
+as an image, so the input requires OCR rather than extraction of a PDF text layer.
 
-![Document AI OCR result for the sample expense receipt](document-ai-ocr.jpg)
+The console displayed the recognized text and bounding boxes for `PEACH CAFE`,
+`1 x Coffee`, `2 x Bagel`, `$3.00`, `$6.00` and the `$9.00` total.
+The [original exported JSON](document-ai-ocr.json) identifies the input as
+`application/pdf` and contains one page, text, layout and confidence values.
+A [plain-text observation](document-ai-ocr.txt) records the processor and date.
+This console run replaces the earlier public-demo screenshot as the submission
+evidence; it was performed on 26 November, separately from the demos on
+14 November.
+
+![Own Document OCR processor analyzing the Peach Cafe PDF in Google Cloud Console](document-ai-ocr.jpg)
 
 ### Cloud Vision OCR
 
